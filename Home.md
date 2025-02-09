@@ -1,0 +1,37 @@
+Welcome to the dotfiles wiki!
+
+### cursor?
+
+`/Users/skilbjo/Library/Application Support/Cursor/User/settings.json`
+
+```json
+{
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.defaultProfile.linux": "bash",
+  "terminal.integrated.defaultProfile.osx": "bash",
+  "packageManager": "npm",
+
+    "vim.vimrc.enable": true,
+    "vim.vimrc.path": "/Users/skilbjo/.vimrc",
+    "vim.foldfix": true,
+    "vim.leader": ",",
+    "vim.insertModeKeyBindings": [
+        {
+            "before": [
+                "<leader>",
+                "s"
+            ],
+            "commands": [
+                "workbench.action.files.save"
+            ],
+            "after": [
+                "<ESC>"
+            ]
+        }
+    ],
+    "diffEditor.maxComputationTime": 0,
+    "files.autoSave": "onWindowChange",
+    "editor.tabSize": 2
+}
+
+```
